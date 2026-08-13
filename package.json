@@ -1,0 +1,47 @@
+{
+  "name": "trajectory-align",
+  "version": "0.1.0",
+  "description": "Order-aware and order-free trajectory alignment with per-argument tolerance, canonical argument encoding, a real maximum bipartite matching and a documented tie-break.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "trajectory",
+    "alignment",
+    "eval",
+    "agents",
+    "tool-use",
+    "bipartite-matching",
+    "determinism"
+  ],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nradawg/trajectory-align.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
